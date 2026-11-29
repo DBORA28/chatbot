@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "/Users/ayush.rai/Documents/ai-labs-base/hr_knowledge_chatbot"
+    ],
+    "allow": [
+      "Bash(git add *)"
+    ]
+  }
+}
