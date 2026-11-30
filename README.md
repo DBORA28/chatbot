@@ -1,11 +1,17 @@
-# 🤖 HR Knowledge Chatbot - RAG-Based AI Assistant with Hallucination Detection
+# 🤖 HR Knowledge Chatbot - RAG-Based AI Assistant
 
-A production-grade **Retrieval Augmented Generation (RAG)** chatbot for HR policy questions with built-in **hallucination detection**, **grounding evaluation**, and **comprehensive testing framework**.
+A production-grade **Retrieval Augmented Generation (RAG)** chatbot that answers HR policy questions with:
+- ✅ **Hallucination Detection** - Finds false claims automatically
+- ✅ **Grounding Scores** - Measures answer quality (0-1 scale)
+- ✅ **Evaluation Framework** - 5 built-in test cases
+- ✅ **Local-First** - Runs entirely on your computer
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![Status: Production Ready](https://img.shields.io/badge/Status-Production%20Ready-green)]()
-[![GitHub](https://img.shields.io/badge/GitHub-hr--chatbot-blue?logo=github)]()
+[![Beginner Friendly](https://img.shields.io/badge/Beginner-Friendly-brightgreen)]()
+
+> **New to programming?** Start with [BEGINNER_SETUP_GUIDE.md](BEGINNER_SETUP_GUIDE.md) - step-by-step instructions for everyone!
 
 ## 🎯 What This Project Teaches
 
